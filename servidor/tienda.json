@@ -1,0 +1,15 @@
+{
+    "token": "ABC-123-SECRET-TOKEN",
+    "categories": [
+        {"id": 1, "name": "Electrónica"},
+        {"id": 2, "name": "Hogar"},
+        {"id": 3, "name": "Moda"}
+    ],
+    "products": [
+        {"id": 101, "name": "Smartphone X", "price": 499.99, "is_featured": true, "id_categoria": 1, "description": "El último smartphone con cámara de 108MP y 12GB de RAM."},
+        {"id": 102, "name": "Laptop Pro", "price": 1299.99, "is_featured": true, "id_categoria": 1, "description": "Portátil potente para profesionales. 32GB RAM y SSD de 1TB."},
+        {"id": 201, "name": "Aspiradora Robótica", "price": 249.50, "is_featured": false, "id_categoria": 2, "description": "Limpia automáticamente tu casa. Control por Wi-Fi."},
+        {"id": 202, "name": "Juego de Sábanas Algodón", "price": 59.90, "is_featured": false, "id_categoria": 2, "description": "Sábanas de algodón egipcio de 500 hilos."},
+        {"id": 301, "name": "Camiseta Algodón", "price": 19.95, "is_featured": true, "id_categoria": 3, "description": "Camiseta básica de algodón orgánico. Varios colores."}
+    ]
+}
