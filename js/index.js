@@ -8,8 +8,8 @@ const STORAGE_KEYS = {
 
 // URL de la API (Asegúrate que estas rutas son correctas en tu servidor)
 const API_URL = {
-    LOGIN: './server/login.php',
-    CART: './server/carrito.php'
+    LOGIN: './servidor/login.php',
+    CART: './servidor/carrito.php'
 };
 
 // --- LocalStorage Utility Functions ---
