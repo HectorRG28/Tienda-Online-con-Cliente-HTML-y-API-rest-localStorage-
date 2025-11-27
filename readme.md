@@ -66,4 +66,4 @@ Si encuentras el error "**Error de conexión con el servidor**" al intentar inic
 
 ##  Autor
 
-* HectorRG28
+* HectorRG28 (Héctor Reca García)

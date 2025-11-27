@@ -2,14 +2,14 @@
     "token": "ABC-123-SECRET-TOKEN",
     "categories": [
         {"id": 1, "name": "Electrónica"},
-        {"id": 2, "name": "Hogar"},
-        {"id": 3, "name": "Moda"}
+        {"id": 2, "name": "Jardinería"},
+        {"id": 3, "name": "Deportivas"}
     ],
     "products": [
-        {"id": 101, "name": "Smartphone X", "price": 499.99, "is_featured": true, "id_categoria": 1, "description": "El último smartphone con cámara de 108MP y 12GB de RAM."},
-        {"id": 102, "name": "Laptop Pro", "price": 1299.99, "is_featured": true, "id_categoria": 1, "description": "Portátil potente para profesionales. 32GB RAM y SSD de 1TB."},
-        {"id": 201, "name": "Aspiradora Robótica", "price": 249.50, "is_featured": false, "id_categoria": 2, "description": "Limpia automáticamente tu casa. Control por Wi-Fi."},
-        {"id": 202, "name": "Juego de Sábanas Algodón", "price": 59.90, "is_featured": false, "id_categoria": 2, "description": "Sábanas de algodón egipcio de 500 hilos."},
-        {"id": 301, "name": "Camiseta Algodón", "price": 19.95, "is_featured": true, "id_categoria": 3, "description": "Camiseta básica de algodón orgánico. Varios colores."}
+        {"id": 101, "name": "Ipad Air", "price": 499, "is_featured": true, "id_categoria": 1, "description": "El último IPAD de apple con 128GB y procesador M3"},
+        {"id": 102, "name": "Nintendo Switch 2 + Mario kart World", "price": 510.50, "is_featured": true, "id_categoria": 1, "description": "La nueva consola de Nintendo llega a nuestras isntalaciones, adquierela y disfrutala con la nueva entrega de Mario Kart."},
+        {"id": 201, "name": "Terrenator 360 Flex Z ", "price": 299.95, "is_featured": false, "id_categoria": 2, "description": "Corta el cesped de tu jardín con facilidad y precisión con esta herramienta de nueva generación."},
+        {"id": 202, "name": "Alicate de Jardinería", "price": 19.95, "is_featured": false, "id_categoria": 2, "description": "útiles paran el día a día en el jardín."},
+        {"id": 301, "name": "Nike Air Jordan 1 MID", "price": 160.50, "is_featured": true, "id_categoria": 3, "description": "Clásicas zapatillas de baloncesto con estilo atemporal, ¡luce el estilo de la leyenda de los Chicago Bulls!"}
     ]
 }
